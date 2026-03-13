@@ -1,0 +1,9 @@
+{
+  "name": "fix-cves",
+  "version": "1.0.0",
+  "description": "Scan and fix CVE vulnerabilities in project dependencies",
+  "author": {
+    "name": "domainname",
+    "email": "1830237+domainname@users.noreply.github.com"
+  }
+}
